@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A2.9 y A2.10 · Inversión inicial y financiamiento - GAMEZONEZ</title>
+    <link rel="stylesheet" href="../CSS/layout.css">
+    <link rel="stylesheet" href="../CSS/documento.css">
+    <style>
+        .finanzas-documento { max-width: 1100px; margin: 0 auto; }
+        .finanzas-hero { padding: 28px 32px; margin-bottom: 24px; background: var(--bg-surface); border: 1px solid var(--border-light); border-left: 6px solid var(--accent-blue); border-radius: 12px; }
+        .finanzas-hero h1 { margin: 14px 0 8px; font-size: clamp(28px, 4vw, 42px); }
+        .finanzas-hero p { color: var(--text-muted); line-height: 1.65; }
+        .finanzas-etiquetas { display: flex; flex-wrap: wrap; gap: 8px; }
+        .finanzas-etiquetas .badge { display: inline-block; }
+        .finanzas-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0 0; }
+        .finanzas-meta div { padding: 14px 16px; background: var(--bg-page); border: 1px solid var(--border-light); border-radius: 8px; }
+        .doc-seccion { margin: 22px 0; padding: 26px; border: 1px solid var(--border-light); border-radius: 12px; background: var(--bg-page); }
+        .doc-seccion h2 { margin-top: 0; padding-bottom: 12px; border-bottom: 2px solid var(--bg-pill); }
+        .doc-seccion h3 { margin-top: 26px; }
+        .doc-seccion p, .doc-seccion li { line-height: 1.7; }
+        .bloque-destacado { padding: 16px 20px; background: var(--bg-surface); border-left: 4px solid var(--accent-blue); border-radius: 6px; }
+        .tabla-responsive { width: 100%; overflow-x: auto; margin: 14px 0 22px; border: 2px solid #64748b; border-radius: 8px; }
+        .tabla-portafolio { width: max-content; min-width: 100%; border: 0; border-collapse: separate; border-spacing: 0; }
+        .tabla-portafolio th, .tabla-portafolio td { border: 0; border-right: 1px solid #64748b; border-bottom: 1px solid #64748b; }
+        .tabla-portafolio tr > :last-child { border-right: 0; }
+        .tabla-portafolio tbody tr:last-child > td,
+        .tabla-portafolio tfoot tr:last-child > td { border-bottom: 0; }
+        .tabla-portafolio thead th { border-bottom: 2px solid #64748b; }
+        .tabla-portafolio tfoot td { border-top: 2px solid #64748b; }
+        .tabla-portafolio td:first-child { font-weight: 600; }
+        .tabla-portafolio tbody tr:nth-child(even) { background: var(--bg-surface); }
+        .meta-integrantes { grid-column: 1 / -1; }
+        @media (max-width: 650px) {
+            .finanzas-hero, .doc-seccion { padding: 20px; }
+            .finanzas-meta { grid-template-columns: 1fr; }
+            .meta-integrantes { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><h2>Emprendimiento</h2></header>
+    <nav class="navbar-wrapper">
+        <div class="navbar">
+            <a href="../index.html" class="nav-link">Inicio</a>
+            <button class="dropbtn active" data-target="menu-capitulos">Capítulos</button>
+            <a href="../gamezone.html" class="nav-link">Game Zone Z</a>
+            <button class="dropbtn" data-target="menu-galeria">Galería</button>
+        </div>
+        <div id="menu-capitulos" class="mega-panel"><div class="mega-panel-inner">
+            <a href="../CAPITULOS/capitulo1.html" class="active">Capítulo 1</a>
+            <a href="../CAPITULOS/capitulo2.html">Capítulo 2</a><a href="../CAPITULOS/capitulo3.html">Capítulo 3</a>
+            <a href="../CAPITULOS/capitulo4.html">Capítulo 4</a><a href="../CAPITULOS/capitulo5.html">Capítulo 5</a>
+            <a href="../CAPITULOS/capitulo6.html">Capítulo 6</a>
+        </div></div>
+        <div id="menu-galeria" class="mega-panel"><div class="mega-panel-inner">
+            <a href="../GALERIA/fotos.html">Fotos</a><a href="../GALERIA/videos.html">Videos</a>
+        </div></div>
+    </nav>
+
+    <main>
+        <article class="doc-contenedor finanzas-documento">
+            <div class="doc-barra-superior"><a href="../CAPITULOS/capitulo1.html" class="btn-volver">← Volver al Capítulo 1</a><a href="https://docs.google.com/document/d/1YxbKTCiL8BMdb-z9OY5GWOGZY7jJqZSw/edit?usp=drive_link&amp;ouid=111735273471731174609&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer" class="btn-original">Abrir documento</a></div>
+            <header class="finanzas-hero">
+                <div class="finanzas-etiquetas"><span class="badge">A2.9</span><span class="badge">A2.10</span><span class="badge">Valor: 3 puntos</span></div>
+                <h1>Inversión inicial y fuentes de financiamiento</h1>
+                <p class="doc-institucion">Politécnico Miguel Ángel Ibáñez · Emprendimiento (MF_004_3) · 6.º A · Año escolar 2026–2027</p>
+                <div class="finanzas-meta">
+                    <div><strong>Emprendimiento</strong><br>GAMEZONEZ</div>
+                    <div><strong>Equipo</strong><br>Los Sopranos</div>
+                    <div class="meta-integrantes"><strong>Integrantes</strong><br>Ewdy Garcia Alcántara y Ayendy Marmolejo Robles</div>
+                </div>
+            </header>
+
+            <section class="doc-seccion">
+                <h2>Propósito</h2>
+                <p class="bloque-destacado">Estimar los recursos económicos y materiales necesarios para iniciar Game Zone Z, investigar sus precios y posibles proveedores, calcular la inversión inicial y comparar las alternativas de financiamiento disponibles.</p>
+            </section>
+
+            <section class="doc-seccion">
+                <h2>1. Parte teórica</h2>
+                <h3>1.1. Recursos necesarios para iniciar un negocio</h3>
+                <p>Los recursos necesarios son los elementos humanos, materiales, tecnológicos y financieros que permiten poner en funcionamiento una empresa.</p>
+                <div class="tabla-responsive"><table class="tabla-portafolio">
+                    <thead><tr><th>Tipo de recurso</th><th>Descripción</th><th>Aplicación en Game Zone Z</th></tr></thead>
+                    <tbody>
+                        <tr><td>Humanos</td><td>Personas encargadas de realizar las actividades del negocio.</td><td>Los dos integrantes se encargarán de atender a los clientes, organizar las sesiones y supervisar los equipos.</td></tr>
+                        <tr><td>Materiales</td><td>Bienes físicos necesarios para operar.</td><td>Mesas, sillas, accesorios, abanicos, cables, regletas y materiales de acondicionamiento.</td></tr>
+                        <tr><td>Tecnológicos</td><td>Equipos y herramientas tecnológicas.</td><td>PlayStation 4, Xbox One, laptop gamer, monitores e internet.</td></tr>
+                        <tr><td>Financieros</td><td>Dinero necesario para iniciar y mantener las operaciones.</td><td>Aportes de los integrantes, capital propio y posibles alternativas de crédito.</td></tr>
+                    </tbody>
+                </table></div>
+
+                <h3>1.2. Inversión inicial</h3>
+                <p>La inversión inicial es la cantidad de dinero que se necesita para poner en funcionamiento un negocio. Incluye la adquisición de equipos, mobiliario, materiales, adecuación del local, formalización y recursos para comenzar las operaciones.</p>
+                <p>En Game Zone Z se contempla una apertura inicial con tres estaciones de videojuegos, utilizando los equipos que ya poseen sus integrantes.</p>
+
+                <h3>1.3. Diferencia entre costos, gastos y capital de trabajo</h3>
+                <ul>
+                    <li><strong>Costos:</strong> desembolsos relacionados directamente con la prestación del servicio, como los recursos necesarios para mantener disponibles las estaciones de videojuegos.</li>
+                    <li><strong>Gastos:</strong> desembolsos necesarios para administrar y mantener el negocio, como alquiler, electricidad, internet, limpieza y publicidad.</li>
+                    <li><strong>Capital de trabajo inicial:</strong> dinero reservado para cubrir los gastos operativos durante los primeros meses de funcionamiento.</li>
+                </ul>
+
+                <h3>1.4. Fuentes de financiamiento</h3>
+                <p>Las fuentes de financiamiento son las alternativas mediante las cuales un emprendimiento puede obtener los recursos económicos necesarios para iniciar o desarrollar sus actividades.</p>
+                <div class="tabla-responsive"><table class="tabla-portafolio">
+                    <thead><tr><th>Fuente</th><th>Descripción</th><th>Ventaja</th><th>Desventaja</th></tr></thead>
+                    <tbody>
+                        <tr><td>Capital propio</td><td>Dinero ahorrado por los integrantes.</td><td>No genera intereses ni deudas.</td><td>Puede ser insuficiente.</td></tr>
+                        <tr><td>Aportes de socios</td><td>Recursos económicos aportados por los integrantes del emprendimiento.</td><td>Permite distribuir la inversión.</td><td>Requiere acuerdos sobre aportes y responsabilidades.</td></tr>
+                        <tr><td>Préstamos bancarios</td><td>Dinero obtenido mediante una entidad financiera.</td><td>Permite disponer de más capital.</td><td>Genera intereses y obligaciones de pago.</td></tr>
+                        <tr><td>Cooperativas</td><td>Financiamiento ofrecido por cooperativas a sus miembros.</td><td>Puede ofrecer alternativas de crédito.</td><td>Exige cumplir condiciones de afiliación y aprobación.</td></tr>
+                        <tr><td>Crédito de proveedores</td><td>Compra de equipos o materiales con un plazo de pago posterior.</td><td>Reduce el desembolso inmediato.</td><td>Genera compromisos de pago y posibles recargos.</td></tr>
+                    </tbody>
+                </table></div>
+
+                <h3>1.5. Instituciones de apoyo en República Dominicana</h3>
+                <div class="tabla-responsive"><table class="tabla-portafolio">
+                    <thead><tr><th>Institución</th><th>Tipo de apoyo</th></tr></thead>
+                    <tbody>
+                        <tr><td>PROMIPYME</td><td>Financiamiento y asistencia para micro, pequeñas y medianas empresas, sujeto a evaluación y requisitos.</td></tr>
+                        <tr><td>Centros MIPYMES</td><td>Asesoría, capacitación y acompañamiento para emprendedores y empresas.</td></tr>
+                        <tr><td>INFOTEP</td><td>Formación técnica, capacitación en emprendimiento y desarrollo de competencias laborales.</td></tr>
+                        <tr><td>MICM</td><td>Orientación y programas para el fortalecimiento de las MIPYMES.</td></tr>
+                        <tr><td>BANRESERVAS</td><td>Productos y servicios financieros para personas y empresas.</td></tr>
+                    </tbody>
+                </table></div>
+                <p class="bloque-destacado"><strong>Importante:</strong> No todas las instituciones ofrecen préstamos directamente. Es necesario consultar sus programas, requisitos, condiciones y disponibilidad antes de considerar cualquier financiamiento.</p>
+            </section>
+
+            <section class="doc-seccion">
+                <h2>2. Parte práctica: A2.9 — Estimación de los recursos y la inversión inicial</h2>
+                <h3>2.1. Descripción del emprendimiento</h3>
+                <p>Game Zone Z es un pequeño centro de entretenimiento mediante videojuegos. Su actividad principal consiste en ofrecer estaciones de juego para que los clientes puedan utilizar diferentes consolas y equipos durante períodos de tiempo establecidos, pagando por el servicio.</p>
+                <p>Para reducir la inversión inicial, se propone comenzar con tres estaciones en un local de aproximadamente 30 m². Esta capacidad permite aprovechar los equipos disponibles y evitar comprar consolas adicionales antes de comprobar la demanda del servicio.</p>
+                <h3>Equipos que ya poseen los integrantes</h3>
+                <div class="tabla-responsive"><table class="tabla-portafolio">
+                    <thead><tr><th>Equipo</th><th>Aportado por</th><th>Situación</th></tr></thead>
+                    <tbody><tr><td>PlayStation 4 Pro</td><td>Ayendy</td><td>Disponible</td></tr><tr><td>Laptop gamer</td><td>Ayendy</td><td>Disponible</td></tr><tr><td>Xbox One S</td><td>Ewdy</td><td>Disponible</td></tr></tbody>
+                </table></div>
+                <p>Estos equipos se consideran aportaciones en especie de los integrantes. No se incluyen como compras nuevas ni se suman al dinero que debe reunirse para abrir el negocio.</p>
+
+                <h3>2.2. Recursos humanos</h3>
+                <p>Durante la primera etapa, el negocio será administrado y atendido por sus dos integrantes.</p>
+                <p>Sus responsabilidades serán:</p>
+                <ul><li>Recibir y orientar a los clientes.</li><li>Registrar los tiempos de uso y organizar los turnos.</li><li>Controlar los pagos correspondientes al servicio.</li><li>Supervisar el funcionamiento y cuidado de las consolas y demás equipos.</li><li>Mantener el orden y la limpieza del establecimiento.</li><li>Revisar los equipos y coordinar su mantenimiento cuando sea necesario.</li></ul>
+                <p>No se contempla contratar empleados adicionales al comenzar. Los integrantes asumirán las actividades operativas inicialmente, por lo que no se incluye una nómina de empleados en este presupuesto. Si posteriormente se establece un pago por su trabajo, deberá incorporarse a los gastos mensuales.</p>
+
+                <h3>2.3. Tabla de estimación de recursos</h3>
+                <p><strong>Fórmula:</strong> Importe = Cantidad × Precio unitario.</p>
+                <p>Los precios de los monitores se toman como referencia de una oferta comercial publicada en República Dominicana. Los demás importes que no tienen una cotización pública confirmada se identifican como estimaciones de planificación y deben verificarse con proveedores.</p>
+                <div class="tabla-responsive"><table class="tabla-portafolio">
+                    <thead><tr><th>Recurso</th><th>Cantidad</th><th>Precio unitario RD$</th><th>Importe RD$</th><th>Posible proveedor</th></tr></thead>
+                    <tbody>
+                        <tr><td>Monitor AOC de 27 pulgadas Full HD</td><td>3</td><td>8,650</td><td>25,950</td><td>CYM Computer / tiendas de informática</td></tr>
+                        <tr><td>Cable HDMI</td><td>3</td><td>350</td><td>1,050</td><td>Tienda de informática local</td></tr>
+                        <tr><td>Cable Ethernet</td><td>3</td><td>350</td><td>1,050</td><td>Tienda de informática local</td></tr>
+                        <tr><td>Regleta con protección</td><td>4</td><td>900</td><td>3,600</td><td>Ferretería local</td></tr>
+                        <tr><td>Reserva para videojuegos iniciales</td><td>1</td><td>9,000</td><td>9,000</td><td>Tienda de videojuegos</td></tr>
+                        <tr><td>Mostrador de recepción sencillo</td><td>1</td><td>6,000</td><td>6,000</td><td>Tiendas de mobiliario de oficina</td></tr>
+                        <tr><td>Silla sencilla</td><td>3</td><td>2,000</td><td>6,000</td><td>Tienda de hogar</td></tr>
+                        <tr><td>Abanico de pared</td><td>4</td><td>1,500</td><td>6,000</td><td>Ferretería o tienda de electrodomésticos</td></tr>
+                        <tr><td>Cubeta de pintura</td><td>5</td><td>500</td><td>2,500</td><td>Ferretería local</td></tr>
+                        <tr><td>Rodillos, brochas y masilla</td><td>3</td><td>1,500</td><td>4,500</td><td>Ferretería local</td></tr>
+                        <tr><td>Mano de obra de pintura</td><td>1</td><td>3,500</td><td>3,500</td><td>Pintor local</td></tr>
+                        <tr><td>Materiales eléctricos</td><td>1</td><td>6,000</td><td>6,000</td><td>Ferretería eléctrica</td></tr>
+                        <tr><td>Mano de obra eléctrica</td><td>1</td><td>4,000</td><td>4,000</td><td>Electricista</td></tr>
+                        <tr><td>Iluminación LED</td><td>1</td><td>1,500</td><td>1,500</td><td>Ferretería eléctrica</td></tr>
+                        <tr><td>Letrero exterior sencillo</td><td>1</td><td>4,000</td><td>4,000</td><td>Rotulista local</td></tr>
+                        <tr><td>Registro de nombre comercial</td><td>1</td><td>4,755</td><td>4,755</td><td>ONAPI</td></tr>
+                        <tr><td>Reserva para Registro Mercantil</td><td>1</td><td>5,000</td><td>5,000</td><td>Cámara de Comercio de La Vega</td></tr>
+                        <tr><td>Reserva para permisos municipales</td><td>1</td><td>2,000</td><td>2,000</td><td>Ayuntamiento</td></tr>
+                        <tr><td>Depósito del local</td><td>2</td><td>15,000</td><td>30,000</td><td>Propietario</td></tr>
+                        <tr><td>Instalación de internet</td><td>1</td><td>1,500</td><td>1,500</td><td>Proveedor de internet</td></tr>
+                        <tr><td>Reserva para depósito eléctrico</td><td>1</td><td>5,000</td><td>5,000</td><td>Distribuidora eléctrica</td></tr>
+                        <tr><td>Publicidad inicial</td><td>1</td><td>1,500</td><td>1,500</td><td>Redes sociales e imprenta</td></tr>
+                    </tbody>
+                    <tfoot><tr><td colspan="3"><strong>Subtotal de recursos y gastos de preparación</strong></td><td><strong>RD$134,405</strong></td><td></td></tr></tfoot>
+                </table></div>
+                <h4>Observaciones sobre los precios</h4>
+                <ul><li>El monitor AOC de 27 pulgadas se utiliza como referencia de precio comercial. Se deben confirmar disponibilidad, garantía y precio al momento de solicitarlo.</li><li>Los precios de mesas, sillas, pintura, materiales eléctricos, mano de obra, cables y abanicos son estimaciones para elaborar el presupuesto. No representan cotizaciones formales.</li><li>La reserva de RD$9,000 para videojuegos es provisional. Se debe elegir una biblioteca inicial compatible con los equipos y comprobar las condiciones de uso comercial de los juegos y servicios.</li><li>El depósito del local se calcula provisionalmente como dos meses de alquiler, tomando como referencia un alquiler mensual de RD$15,000.</li><li>El monto de permisos municipales es una reserva, no una tarifa oficial confirmada.</li><li>El Registro Mercantil debe cotizarse según el tipo de empresa y su capital. El monto incluido es una provisión presupuestaria.</li><li>Los equipos que ya poseen los integrantes no se vuelven a contabilizar como adquisiciones.</li></ul>
+
+                <h3>2.4. Adecuación del local</h3>
+                <p>El local debe contar con condiciones apropiadas para instalar las tres estaciones, permitir la circulación de los clientes y mantener los equipos organizados.</p>
+                <p>Se contemplan las siguientes adecuaciones:</p>
+                <ul><li>Pintura y preparación de las paredes.</li><li>Instalación y revisión de conexiones eléctricas.</li><li>Distribución de mesas y sillas.</li><li>Instalación de abanicos e iluminación.</li><li>Colocación de un letrero exterior.</li><li>Organización de los cables para evitar obstáculos.</li></ul>
+                <p>No se incluye aire acondicionado en la primera etapa, con el objetivo de reducir la inversión inicial. Se utilizarán abanicos y se evaluará la climatización adicional cuando el negocio tenga ingresos suficientes.</p>
+
+                <h3>2.5. Resumen de la inversión inicial</h3>
+                <div class="tabla-responsive"><table class="tabla-portafolio">
+                    <thead><tr><th>Categoría</th><th>Monto RD$</th></tr></thead>
+                    <tbody><tr><td>Equipos tecnológicos y protección eléctrica</td><td>30,450</td></tr><tr><td>Videojuegos iniciales</td><td>9,000</td></tr><tr><td>Mobiliario</td><td>16,500</td></tr><tr><td>Adecuación del local, ventilación e instalaciones</td><td>29,600</td></tr><tr><td>Gastos de formalización y permisos (reserva)</td><td>11,755</td></tr><tr><td>Publicidad inicial</td><td>1,500</td></tr><tr><td>Depósito del local, instalación de internet y reserva eléctrica</td><td>36,500</td></tr><tr><td>Imprevistos (10 % de los recursos y adecuaciones presupuestados)</td><td>8,555</td></tr><tr><td>Capital de trabajo inicial para dos meses</td><td>47,200–53,200</td></tr></tbody>
+                    <tfoot><tr><td><strong>TOTAL DE INVERSIÓN INICIAL</strong></td><td><strong>RD$191,060–197,060</strong></td></tr></tfoot>
+                </table></div>
+                <p><strong>Cálculo de imprevistos:</strong> La base utilizada para este cálculo es RD$85,550, correspondiente a equipos, videojuegos, mobiliario, ventilación y adecuación del local. RD$85,550 × 10 % = RD$8,555. Los depósitos, formalización y capital de trabajo no se incluyen en la base de este porcentaje.</p>
+
+                <h3>2.6. Gastos mensuales de funcionamiento</h3>
+                <p>Se consideran los gastos necesarios para mantener abierto el establecimiento después de su puesta en funcionamiento.</p>
+                <div class="tabla-responsive"><table class="tabla-portafolio"><thead><tr><th>Concepto</th><th>Monto mensual RD$</th></tr></thead><tbody><tr><td>Alquiler del local</td><td>15,000</td></tr><tr><td>Electricidad</td><td>4,000–6,000</td></tr><tr><td>Internet</td><td>2,100</td></tr><tr><td>Suscripciones o servicios en línea</td><td>1,000–2,000</td></tr><tr><td>Limpieza y mantenimiento</td><td>1,500</td></tr></tbody><tfoot><tr><td><strong>TOTAL MENSUAL</strong></td><td><strong>23,600–26,600</strong></td></tr></tfoot></table></div>
+                <p>La electricidad se presenta como un rango estimado, porque el consumo dependerá del horario de operación, los equipos utilizados y las condiciones del local. El costo de suscripciones también puede variar según las plataformas y los servicios que realmente se necesiten.</p>
+
+                <h3>2.7. Capital de trabajo inicial</h3>
+                <p>Se propone reservar dinero suficiente para cubrir dos meses de funcionamiento.</p>
+                <div class="tabla-responsive"><table class="tabla-portafolio"><thead><tr><th>Concepto</th><th>Dos meses RD$</th></tr></thead><tbody><tr><td>Alquiler</td><td>30,000</td></tr><tr><td>Electricidad</td><td>8,000–12,000</td></tr><tr><td>Internet</td><td>4,200</td></tr><tr><td>Suscripciones o servicios en línea</td><td>2,000–4,000</td></tr><tr><td>Limpieza y mantenimiento</td><td>3,000</td></tr></tbody><tfoot><tr><td><strong>CAPITAL DE TRABAJO</strong></td><td><strong>47,200–53,200</strong></td></tr></tfoot></table></div>
+                <p>Este fondo no duplica los gastos de alquiler, electricidad e internet de la tabla de inversión: los incluye como dinero reservado para cubrir los primeros dos meses de operación.</p>
+
+                <h3>2.8. Proyección de crecimiento</h3>
+                <p>Una vez que las tres estaciones estén funcionando y se conozca la demanda real del servicio, Game Zone Z podrá evaluar la ampliación a cinco estaciones. La expansión requeriría adquirir dos equipos adicionales, dos monitores, controles, accesorios y posiblemente más mobiliario. Esos gastos no se incluyen en la inversión inicial porque no son indispensables para comenzar con los recursos actuales.</p>
+            </section>
+
+            <section class="doc-seccion">
+                <h2>3. Parte práctica: A2.10 — Investigación de alternativas de financiamiento</h2>
+                <p>Para financiar la inversión inicial se consideran alternativas que podrían utilizar los integrantes del emprendimiento. No se da por hecho que alguna entidad o proveedor haya aprobado un préstamo o crédito.</p>
+                <h3>3.1. Cuadro comparativo de alternativas</h3>
+                <div class="tabla-responsive"><table class="tabla-portafolio"><thead><tr><th>Alternativa</th><th>Institución o fuente</th><th>Requisitos</th><th>Ventajas</th><th>Desventajas</th></tr></thead><tbody>
+                    <tr><td>Aportes de los integrantes</td><td>Ewdy y Ayendy</td><td>Acordar el monto, la fecha y la forma de aporte.</td><td>No genera intereses y permite conservar el control del negocio.</td><td>El capital disponible puede no ser suficiente.</td></tr>
+                    <tr><td>Préstamo para emprendimiento</td><td>PROMIPYME</td><td>Solicitud, identificación, garante cuando corresponda, plan de negocio, capacitación y cotizaciones. Sujeto a evaluación y requisitos de edad.</td><td>Puede facilitar el inicio de una microempresa.</td><td>Genera una obligación de pago y depende de la aprobación.</td></tr>
+                    <tr><td>Crédito de proveedores</td><td>Tiendas de equipos, mobiliario y materiales</td><td>Aprobación del proveedor, acuerdo de pago y capacidad para cumplir las cuotas.</td><td>Permite adquirir recursos sin pagar todo de inmediato.</td><td>Puede generar intereses, recargos o compromisos de pago.</td></tr>
+                    <tr><td>Crédito cooperativo</td><td>Cooperativa Vega Real</td><td>Afiliación, aportaciones y cumplimiento de las condiciones del producto financiero.</td><td>Permite consultar alternativas de ahorro y crédito en La Vega.</td><td>La aprobación y las condiciones dependen de la cooperativa.</td></tr>
+                </tbody></table></div>
+                <h3>Consideraciones sobre el financiamiento</h3>
+                <ul><li>Los aportes de los integrantes son la primera alternativa que se debe evaluar porque no generan intereses.</li><li>El crédito de proveedores solo se considerará si se consigue un acuerdo formal y las condiciones de pago son razonables.</li><li>Los préstamos de entidades financieras se presentan como alternativas investigadas, no como dinero aprobado.</li><li>No se contempla apoyo económico familiar como fuente de financiamiento.</li><li>La elegibilidad para créditos depende de la edad, la capacidad legal, los ingresos y los requisitos de cada entidad. PROMIPYME establece condiciones específicas de evaluación; su préstamo individual, por ejemplo, contempla solicitantes de 18 a 75 años y negocios con al menos tres meses de operación. Por ello, no se considera un financiamiento disponible de manera automática para los integrantes.</li></ul>
+
+                <h3>3.2. Instituciones de apoyo investigadas</h3>
+                <div class="tabla-responsive"><table class="tabla-portafolio"><thead><tr><th>Institución</th><th>Apoyo que ofrece</th><th>Utilidad para Game Zone Z</th></tr></thead><tbody>
+                    <tr><td>PROMIPYME</td><td>Programas de financiamiento y apoyo a micro y pequeñas empresas.</td><td>Permite investigar opciones de financiamiento para emprendimientos nuevos y conocer sus requisitos.</td></tr>
+                    <tr><td>Centros MIPYMES</td><td>Asesoría y acompañamiento empresarial.</td><td>Puede orientar sobre costos, administración, planificación y desarrollo del negocio.</td></tr>
+                    <tr><td>INFOTEP</td><td>Capacitación técnica y formación profesional.</td><td>Puede contribuir a mejorar las capacidades administrativas y emprendedoras de los integrantes.</td></tr>
+                </tbody></table></div>
+                <h4>Fuentes institucionales</h4>
+                <ul><li>PROMIPYME: <a href="https://promipyme.gob.do/" target="_blank" rel="noopener">promipyme.gob.do</a></li><li>Préstamos de emprendimiento: <a href="https://www.promipyme.gob.do/servicios/prestamos-de-emprendimiento" target="_blank" rel="noopener">servicios de préstamos de emprendimiento</a></li><li>Centros MIPYMES: <a href="https://centrosmipymes.org/" target="_blank" rel="noopener">centrosmipymes.org</a></li><li>INFOTEP: <a href="https://infotep.gob.do/" target="_blank" rel="noopener">infotep.gob.do</a></li><li>Programa de emprendimiento de INFOTEP: <a href="https://observatorio.infotep.gob.do/empresas-emprendimiento/" target="_blank" rel="noopener">observatorio.infotep.gob.do</a></li></ul>
+
+                <h3>3.3. Selección de la fuente de financiamiento</h3>
+                <h4>¿Cuánto dinero necesitamos para iniciar el negocio?</h4>
+                <p>La inversión inicial estimada es de RD$191,060 a RD$197,060, incluyendo los recursos necesarios, la preparación del local, los depósitos, los imprevistos y dos meses de capital de trabajo.</p>
+                <h4>¿Cuánto podrían aportar los integrantes del equipo?</h4>
+                <p>Se plantea como meta de aportación económica inicial:</p>
+                <div class="tabla-responsive"><table class="tabla-portafolio"><thead><tr><th>Integrante</th><th>Aporte proyectado</th></tr></thead><tbody><tr><td>Ewdy Garcia Alcántara</td><td>RD$50,000</td></tr><tr><td>Ayendy Marmolejo Robles</td><td>RD$50,000</td></tr></tbody><tfoot><tr><td><strong>Total proyectado</strong></td><td><strong>RD$100,000</strong></td></tr></tfoot></table></div>
+                <p>Estos aportes son una propuesta de planificación y todavía deben acordarse y confirmarse. Los equipos que ya poseen los integrantes se consideran aportaciones en especie y no forman parte de los RD$100,000 en efectivo.</p>
+                <h4>¿Cuánto dinero necesitarían conseguir mediante otras fuentes?</h4>
+                <p>Si se logra reunir el aporte proyectado de RD$100,000, quedaría pendiente:</p>
+                <ul><li>Inversión mínima: RD$191,060 − RD$100,000 = RD$91,060.</li><li>Inversión máxima: RD$197,060 − RD$100,000 = RD$97,060.</li></ul>
+                <p>Por tanto, sería necesario conseguir entre RD$91,060 y RD$97,060 adicionales o reducir y posponer algunos gastos antes de iniciar las operaciones.</p>
+                <h4>¿Cuál alternativa consideran más conveniente y por qué?</h4>
+                <p>La alternativa principal sería utilizar los aportes propios de los integrantes, porque no generan intereses ni cuotas de préstamos. Como complemento, se podría investigar el crédito de proveedores para algunos equipos o materiales, siempre que se consiga una propuesta formal con condiciones de pago que el negocio pueda cumplir.</p>
+                <p>No se considera conveniente depender de un préstamo que todavía no ha sido aprobado. Si no se reúne el capital necesario, se deberán posponer algunos gastos de expansión o adecuaciones no esenciales y ajustar el inicio del negocio a los recursos realmente disponibles.</p>
+                <h4>¿Qué institución podría ofrecerles capacitación o asesoría?</h4>
+                <p>Los Centros MIPYMES podrían orientar a los integrantes en la elaboración del plan de negocio, organización administrativa, estructura de costos y planificación financiera. INFOTEP también representa una alternativa para recibir formación relacionada con emprendimiento, administración y desarrollo de competencias.</p>
+            </section>
+
+            <section class="doc-seccion">
+                <h2>4. Trabajo colaborativo</h2>
+                <div class="tabla-responsive"><table class="tabla-portafolio"><thead><tr><th>Integrante</th><th>Responsabilidades</th></tr></thead><tbody><tr><td>Ewdy Garcia Alcántara</td><td>Investigación de equipos, accesorios, precios y cálculos de inversión.</td></tr><tr><td>Ayendy Marmolejo Robles</td><td>Investigación del local, mobiliario, instalaciones y alternativas institucionales.</td></tr><tr><td>Ambos integrantes</td><td>Revisión del presupuesto, comparación de financiamiento, selección de alternativas y preparación de la entrega.</td></tr></tbody></table></div>
+            </section>
+
+            <section class="doc-seccion">
+                <h2>5. Evidencias de cotizaciones y proveedores</h2>
+                <p>Para respaldar la estimación de la inversión se consultan catálogos, tiendas y fuentes institucionales. Los precios deben acompañarse de capturas donde aparezcan el producto, el proveedor y la fecha de consulta.</p>
+                <div class="tabla-responsive"><table class="tabla-portafolio"><thead><tr><th>Recurso o servicio</th><th>Posible proveedor o referencia</th></tr></thead><tbody>
+                    <tr><td>Monitores de 27 pulgadas</td><td><a href="https://preciord.com/precios/monitores/27-pulgadas/" target="_blank" rel="noopener">Referencia de precios de monitores</a></td></tr><tr><td>Equipos y accesorios tecnológicos</td><td>Tiendas de informática de La Vega</td></tr><tr><td>Mesas y sillas</td><td>Mueblerías de La Vega</td></tr><tr><td>Pintura y materiales</td><td>Ferreterías de La Vega</td></tr><tr><td>Instalaciones eléctricas</td><td>Ferreterías eléctricas y electricistas locales</td></tr><tr><td>Nombre comercial</td><td><a href="https://onapi.gob.do/" target="_blank" rel="noopener">ONAPI</a></td></tr><tr><td>Registro Mercantil</td><td><a href="https://camaralavega.org.do/registro-mercantil/" target="_blank" rel="noopener">Cámara de Comercio de La Vega</a></td></tr><tr><td>Alquiler de local</td><td>Anuncios inmobiliarios y propietarios de locales comerciales en La Vega</td></tr>
+                </tbody></table></div>
+                <h3>Posibles proveedores para solicitar cotizaciones</h3>
+                <p>Los siguientes establecimientos se consideran opciones para investigar disponibilidad y precios. Su inclusión no significa que ya hayan ofrecido una cotización ni que se haya confirmado la existencia de todos los artículos.</p>
+                <ul><li>Tiendas de informática: equipos, monitores, cables y accesorios.</li><li>Mueblerías: mesas y sillas.</li><li>Ferreterías: pintura, iluminación, regletas y materiales eléctricos.</li><li>Proveedores de internet: instalación y servicio mensual.</li><li>Propietarios de locales comerciales: alquiler y condiciones del depósito.</li></ul>
+            </section>
+
+            <section class="doc-seccion">
+                <h2>6. Criterios de evaluación</h2>
+                <div class="tabla-responsive"><table class="tabla-portafolio"><thead><tr><th>Actividad</th><th>Criterio</th><th>Puntos</th></tr></thead><tbody><tr><td>A2.9</td><td>Identificación de recursos necesarios.</td><td>0.50</td></tr><tr><td>A2.9</td><td>Investigación de precios y proveedores.</td><td>0.50</td></tr><tr><td>A2.9</td><td>Cálculo correcto de la inversión inicial.</td><td>0.75</td></tr><tr><td>A2.9</td><td>Organización y trabajo colaborativo.</td><td>0.25</td></tr><tr><td>A2.10</td><td>Investigación y comparación de alternativas e instituciones.</td><td>0.50</td></tr><tr><td>A2.10</td><td>Selección y justificación del financiamiento.</td><td>0.50</td></tr></tbody><tfoot><tr><td colspan="2"><strong>TOTAL</strong></td><td><strong>3.00</strong></td></tr></tfoot></table></div>
+            </section>
+
+            <section class="doc-seccion">
+                <h2>7. Evidencias de entrega</h2>
+                <p>Para completar las actividades A2.9 y A2.10 se deben conservar y presentar las siguientes evidencias:</p>
+                <ul><li>Tabla de recursos, cantidades, precios unitarios e importes.</li><li>Resumen de la inversión inicial por categorías.</li><li>Capturas de los precios consultados y catálogos de proveedores.</li><li>Cotizaciones pendientes de los proveedores locales.</li><li>Estimación de los gastos mensuales y capital de trabajo.</li><li>Cuadro comparativo de las alternativas de financiamiento.</li><li>Información de al menos dos instituciones de apoyo.</li><li>Justificación de la fuente de financiamiento seleccionada.</li><li>Distribución de las responsabilidades de los integrantes.</li></ul>
+                <p>Estos materiales podrán utilizarse posteriormente para desarrollar el plan financiero correspondiente al RA5.</p>
+            </section>
+
+            <section class="doc-seccion">
+                <h2>8. Conclusión</h2>
+                <p>La planificación de la inversión inicial permite identificar los recursos necesarios para establecer Game Zone Z y calcular cuánto dinero se requiere para comenzar sus operaciones.</p>
+                <p>La propuesta se basa en iniciar con tres estaciones de videojuegos, aprovechando los equipos que ya poseen los integrantes y evitando realizar compras de consolas adicionales antes de comprobar la demanda del servicio.</p>
+                <p>El presupuesto estimado se encuentra entre RD$191,060 y RD$197,060, incluyendo la preparación del establecimiento y dos meses de capital de trabajo. Esta cantidad es una proyección que debe ajustarse después de obtener cotizaciones definitivas de los proveedores y confirmar las condiciones del local.</p>
+                <p>En cuanto al financiamiento, se considera que los aportes de los integrantes constituyen la alternativa inicial más conveniente, mientras que el crédito de proveedores puede evaluarse como complemento si se ofrecen condiciones favorables. La planificación por etapas permitirá controlar los gastos y reducir la necesidad de asumir obligaciones financieras que el emprendimiento todavía no pueda cubrir.</p>
+                <p class="bloque-destacado"><strong>Nota final:</strong> Los precios y cantidades son estimaciones para fines académicos. No se realizaron compras reales ni se han confirmado préstamos, créditos o acuerdos comerciales. Las cotizaciones, permisos y condiciones definitivas deberán verificarse antes de poner en funcionamiento el negocio.</p>
+            </section>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-header"><div class="logo">GAME<span>ZONEZ</span></div><div class="tag">PORTAFOLIO ACADÉMICO</div></div>
+        <div class="footer-content">
+            <div class="info"><h3>Asignatura</h3><p>Emprendimiento (MF_004_3)</p></div>
+            <div class="info"><h3>Curso</h3><p>6.º A</p></div>
+            <div class="info"><h3>Centro educativo</h3><p>Politécnico Miguel Ángel Ibáñez</p></div>
+            <div class="info"><h3>Docente</h3><p>Johanny del Carmen Guerrero de la Cruz</p></div>
+        </div>
+        <div class="authors"><h3>Elaborado por</h3><p>Ewdy Garcia Alcántara</p><p>Ayendy Marmolejo Robles</p></div>
+        <div class="footer-bottom">Portafolio digital de evidencias · Año escolar 2026–2027 · «Rendirse no es una opción».</div>
+    </footer>
+    <script src="../JS/main.js"></script>
+</body>
+</html>

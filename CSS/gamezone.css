@@ -1,0 +1,105 @@
+    .gz-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    }
+
+    .bloque-gz {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 28px;
+    }
+
+    .bloque-gz h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    color: var(--text-main);
+    }
+
+    .bloque-gz h2 {
+    margin: 0 0 14px 0;
+    font-size: 20px;
+    color: var(--text-main);
+    }
+
+    .bloque-gz h3 {
+    margin: 0 0 16px 0;
+    font-size: 16px;
+    font-weight: normal;
+    color: var(--accent-blue);
+    }
+
+    .bloque-gz p {
+    margin: 0 0 10px 0;
+    line-height: 1.6;
+    color: var(--text-main);
+    }
+
+    .bloque-gz p:last-child {
+    margin-bottom: 0;
+    }
+
+    /* Filas de 2 columnas (Idea/Propuesta y Misión/Visión) */
+    .grid-dos-columnas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    }
+
+    /* Cuadrícula de 3 columnas para los 6 valores */
+    .grid-valores {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    }
+
+    .item-valor {
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    padding: 18px;
+    }
+
+    .item-valor strong {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    color: var(--text-main);
+    }
+
+    .item-valor p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-muted);
+    }
+
+    /* Objetivos */
+    .sub-bloque {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-light);
+    }
+
+    .sub-bloque h4 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: var(--text-main);
+    }
+
+    .lista-ordenada,
+    .lista-proyecto {
+    margin: 8px 0 0 0;
+    padding-left: 20px;
+    color: var(--text-main);
+    line-height: 1.7;
+    }
+
+    @media (max-width: 768px) {
+    .grid-dos-columnas,
+    .grid-valores {
+        grid-template-columns: 1fr;
+    }
+    }

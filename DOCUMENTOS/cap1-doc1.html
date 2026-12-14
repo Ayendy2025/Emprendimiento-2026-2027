@@ -1,0 +1,360 @@
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/layout.css">
+    <link rel="stylesheet" href="../CSS/documento.css">
+    <style>
+        .foda-documento { max-width: 1100px; margin: 0 auto; }
+        .foda-hero { padding: 28px 32px; margin-bottom: 24px; background: var(--bg-surface); border: 1px solid var(--border-light); border-left: 6px solid var(--accent-blue); border-radius: 12px; }
+        .foda-hero h1 { margin: 14px 0 8px; font-size: clamp(28px, 4vw, 42px); }
+        .foda-hero p { color: var(--text-muted); line-height: 1.65; }
+        .foda-etiquetas { display: flex; flex-wrap: wrap; gap: 8px; }
+        .foda-etiquetas .badge { display: inline-block; }
+        .foda-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0 0; }
+        .foda-meta div { padding: 14px 16px; background: var(--bg-page); border: 1px solid var(--border-light); border-radius: 8px; }
+        .foda-meta .meta-integrantes { grid-column: 1 / -1; }
+        .doc-seccion { margin: 22px 0; padding: 26px; border: 1px solid var(--border-light); border-radius: 12px; background: var(--bg-page); }
+        .doc-seccion h2 { margin-top: 0; padding-bottom: 12px; border-bottom: 2px solid var(--bg-pill); }
+        .doc-seccion h3 { margin-top: 26px; }
+        .doc-seccion p, .doc-seccion li { line-height: 1.7; }
+        .tabla-responsive { width: 100%; overflow-x: auto; margin: 14px 0 22px; border: 2px solid #64748b; border-radius: 8px; }
+        .tabla-portafolio { width: max-content; min-width: 100%; border: 0; border-collapse: separate; border-spacing: 0; }
+        .tabla-portafolio th, .tabla-portafolio td { border: 0; border-right: 1px solid #64748b; border-bottom: 1px solid #64748b; }
+        .tabla-portafolio tr > :last-child { border-right: 0; }
+        .tabla-portafolio tbody tr:last-child > td,
+        .tabla-portafolio tfoot tr:last-child > td { border-bottom: 0; }
+        .tabla-portafolio thead th { border-bottom: 2px solid #64748b; }
+        .tabla-portafolio tfoot td { border-top: 2px solid #64748b; }
+        .tabla-portafolio tbody tr:nth-child(even) { background: var(--bg-surface); }
+        .foda-grid { gap: 16px; }
+        .foda-cuadrante { border: 1px solid #94a3b8; border-radius: 8px; padding: 18px; }
+        .doc-enlace-caja { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 16px; background: var(--bg-surface); border: 1px solid var(--border-light); border-radius: 8px; }
+        @media (max-width: 650px) {
+            .foda-hero, .doc-seccion { padding: 20px; }
+            .foda-meta { grid-template-columns: 1fr; }
+            .foda-meta .meta-integrantes { grid-column: auto; }
+        }
+    </style>
+    <title>A2.8 · Análisis FODA - GAMEZONEZ</title>
+    </head>
+    <body>
+
+    <header>
+        <h2>Emprendimiento</h2>
+    </header>
+
+    <nav class="navbar-wrapper">
+        <div class="navbar">
+        <a href="../index.html" class="nav-link">Inicio</a>
+        <button class="dropbtn active" data-target="menu-capitulos">Capítulos</button>
+        <a href="../gamezone.html" class="nav-link">Game Zone Z</a>
+        <button class="dropbtn" data-target="menu-galeria">Galería</button>
+        </div>
+
+        <div id="menu-capitulos" class="mega-panel">
+        <div class="mega-panel-inner">
+            <a href="../CAPITULOS/capitulo1.html" class="active">Capítulo 1</a>
+            <a href="../CAPITULOS/capitulo2.html">Capítulo 2</a>
+            <a href="../CAPITULOS/capitulo3.html">Capítulo 3</a>
+            <a href="../CAPITULOS/capitulo4.html">Capítulo 4</a>
+            <a href="../CAPITULOS/capitulo5.html">Capítulo 5</a>
+            <a href="../CAPITULOS/capitulo6.html">Capítulo 6</a>
+        </div>
+        </div>
+
+        <div id="menu-galeria" class="mega-panel">
+        <div class="mega-panel-inner">
+            <a href="../GALERIA/fotos.html">Fotos</a>
+            <a href="../GALERIA/videos.html">Videos</a>
+        </div>
+        </div>
+    </nav>
+
+    <main>
+        <article class="doc-contenedor foda-documento">
+
+        <!-- Barra superior de navegación del documento -->
+        <div class="doc-barra-superior">
+            <a href="../CAPITULOS/capitulo1.html" class="btn-volver">← Volver al Capítulo 1</a>
+            <a href="https://docs.google.com/document/d/1XzHgNOsLiuq2vTVJ9_FZWv7vKrTH3X7o/edit?usp=drive_link&ouid=111735273471731174609&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="btn-original">Abrir documento</a>
+        </div>
+
+        <!-- Encabezado académico de la actividad -->
+        <header class="foda-hero">
+            <div class="foda-etiquetas">
+            <span class="badge">A2.8</span>
+            <span class="badge">RA2 · Trabajo colaborativo</span>
+            <span class="badge">Valor: 2 puntos</span>
+            </div>
+            <h1>Análisis FODA de GAMEZONEZ</h1>
+            <p class="doc-institucion">Politécnico Miguel Ángel Ibáñez · Módulo: Emprendimiento (MF_004_3)</p>
+
+            <div class="foda-meta">
+            <div><strong>Emprendimiento:</strong> GAMEZONEZ</div>
+            <div><strong>Equipo:</strong> Los Sopranos</div>
+            <div><strong>Curso / Sección:</strong> 6.º A (6.º A y 6.º B)</div>
+            <div><strong>Período:</strong> 2026–2027</div>
+            <div class="meta-integrantes"><strong>Integrantes:</strong> Ewdy Garcia Alcántara y Ayendy Marmolejo Robles</div>
+            </div>
+        </header>
+
+        <!-- 1. Propósito e instrucciones -->
+        <section class="doc-seccion">
+            <h2>1. Propósito e instrucciones</h2>
+            <p>
+            Identificar las fortalezas, oportunidades, debilidades y amenazas de nuestra propuesta de negocio, <strong>GAMEZONEZ</strong>, un centro de entretenimiento especializado en videojuegos. Para ello, analizamos nuestra idea, los posibles clientes, los recursos necesarios y las condiciones que podrían favorecer o dificultar su funcionamiento.
+            </p>
+        </section>
+
+        <!-- 2. Preguntas orientadoras -->
+        <section class="doc-seccion">
+            <h2>2. Preguntas orientadoras</h2>
+
+            <div class="preguntas-grupo">
+            <h3>Fortalezas <small>(Factores internos positivos: ventajas y recursos propios)</small></h3>
+            <div class="pregunta-item">
+                <strong>¿Qué hace diferente nuestra propuesta?</strong>
+                <p>Ofrecemos un espacio especializado en videojuegos, con alquiler de consolas y computadoras por tiempo de uso.</p>
+            </div>
+            <div class="pregunta-item">
+                <strong>¿Qué habilidades y recursos tenemos?</strong>
+                <p>Contamos con creatividad para desarrollar la identidad del negocio y conocimientos básicos sobre tecnología y videojuegos.</p>
+            </div>
+            <div class="pregunta-item">
+                <strong>¿Qué ventajas podemos ofrecer?</strong>
+                <p>Precios accesibles, variedad de videojuegos y un espacio para compartir con amigos.</p>
+            </div>
+            </div>
+
+            <div class="preguntas-grupo">
+            <h3>Oportunidades <small>(Factores externos positivos: condiciones favorables del entorno)</small></h3>
+            <div class="pregunta-item">
+                <strong>¿Existe una necesidad insatisfecha?</strong>
+                <p>Existe la posibilidad de atender a personas que desean jugar videojuegos, pero no cuentan con equipos propios.</p>
+            </div>
+            <div class="pregunta-item">
+                <strong>¿Hay clientes interesados o poca competencia?</strong>
+                <p>Tenemos como posibles clientes a niños, adolescentes y adultos interesados en los videojuegos. La competencia local está pendiente de investigar.</p>
+            </div>
+            <div class="pregunta-item">
+                <strong>¿Qué tendencias podemos aprovechar?</strong>
+                <p>El interés por los videojuegos, los torneos y las experiencias de entretenimiento gamer.</p>
+            </div>
+            </div>
+
+            <div class="preguntas-grupo">
+            <h3>Debilidades <small>(Factores internos negativos: limitaciones propias)</small></h3>
+            <div class="pregunta-item">
+                <strong>¿Qué recursos nos faltan?</strong>
+                <p>Capital suficiente para adquirir consolas, computadoras, mobiliario y acondicionar el establecimiento.</p>
+            </div>
+            <div class="pregunta-item">
+                <strong>¿Tenemos poca experiencia o conocimientos?</strong>
+                <p>Tenemos poca experiencia en administración de negocios y gestión de establecimientos de entretenimiento.</p>
+            </div>
+            <div class="pregunta-item">
+                <strong>¿Qué debemos mejorar?</strong>
+                <p>La planificación financiera, la organización del servicio y el conocimiento sobre mantenimiento de equipos.</p>
+            </div>
+            </div>
+
+            <div class="preguntas-grupo">
+            <h3>Amenazas <small>(Factores externos negativos: riesgos del entorno)</small></h3>
+            <div class="pregunta-item">
+                <strong>¿Existe mucha competencia?</strong>
+                <p>Podrían existir otros establecimientos de entretenimiento que atraigan a nuestros posibles clientes.</p>
+            </div>
+            <div class="pregunta-item">
+                <strong>¿Podrían aumentar los precios de materiales?</strong>
+                <p>Sí, los precios de las consolas, computadoras, accesorios y repuestos pueden aumentar.</p>
+            </div>
+            <div class="pregunta-item">
+                <strong>¿Qué riesgos económicos, legales o ambientales existen?</strong>
+                <p>Los altos gastos de electricidad e internet, los permisos necesarios para operar y los residuos electrónicos generados por los equipos.</p>
+            </div>
+            </div>
+        </section>
+
+        <!-- 3. Elaboración de la matriz -->
+        <section class="doc-seccion">
+            <h2>3. Elaboración de la matriz</h2>
+            <p>
+            Para elaborar nuestra matriz FODA, analizamos los factores internos y externos que pueden influir en GAMEZONEZ. Clasificamos cuatro aspectos por categoría, considerando las ventajas de nuestra propuesta, sus limitaciones y los posibles riesgos y oportunidades del mercado.
+            </p>
+        </section>
+
+        <!-- 4. Matriz FODA de nuestra propuesta -->
+        <section class="doc-seccion">
+            <h2>4. Matriz FODA de nuestra propuesta</h2>
+            <div class="foda-grid">
+
+            <div class="foda-cuadrante">
+                <h3>Fortalezas</h3>
+                <ul>
+                <li>Servicio especializado en entretenimiento mediante videojuegos.</li>
+                <li>Precios por tiempo de uso que permiten acceder al servicio sin comprar una consola.</li>
+                <li>Variedad de equipos, videojuegos y plataformas.</li>
+                <li>Identidad visual propia y una propuesta dirigida a diferentes edades.</li>
+                </ul>
+            </div>
+
+            <div class="foda-cuadrante">
+                <h3>Oportunidades</h3>
+                <ul>
+                <li>Personas interesadas en videojuegos que no cuentan con equipos propios.</li>
+                <li>Posibilidad de atraer niños, adolescentes y adultos.</li>
+                <li>Organización de torneos y actividades recreativas.</li>
+                <li>Oportunidad de introducir un servicio diferente en la comunidad, sujeto a verificar la competencia existente.</li>
+                </ul>
+            </div>
+
+            <div class="foda-cuadrante">
+                <h3>Debilidades</h3>
+                <ul>
+                <li>Necesidad de una inversión inicial considerable.</li>
+                <li>Falta de experiencia en la administración de un negocio.</li>
+                <li>Dependencia de equipos tecnológicos que requieren mantenimiento.</li>
+                <li>Necesidad de contar con un local adecuado, mobiliario y conexión estable a internet.</li>
+                </ul>
+            </div>
+
+            <div class="foda-cuadrante">
+                <h3>Amenazas</h3>
+                <ul>
+                <li>Competencia de otros centros de entretenimiento y videojuegos.</li>
+                <li>Aumento de los precios de equipos, accesorios y repuestos.</li>
+                <li>Gastos elevados de electricidad, internet y mantenimiento.</li>
+                <li>Posibles problemas técnicos, fallos de los equipos y requisitos legales para operar.</li>
+                </ul>
+            </div>
+
+            </div>
+        </section>
+
+                <!-- 5. Interpretación de los resultados -->
+        <section class="doc-seccion">
+            <h2>5. Interpretación de los resultados</h2>
+
+            <ol class="lista-interpretacion">
+            <li>
+                <strong>¿Cuál es nuestra principal fortaleza y cómo podemos aprovecharla?</strong>
+                <p>Nuestra principal fortaleza es ofrecer entretenimiento gamer sin que los clientes tengan que comprar sus propios equipos. Podemos aprovecharla mediante precios accesibles y una variedad de videojuegos que atraigan a diferentes personas.</p>
+            </li>
+            <li>
+                <strong>¿Qué oportunidad podría favorecer el crecimiento del negocio?</strong>
+                <p>La posibilidad de atraer a personas que disfrutan de los videojuegos, pero no cuentan con consolas o computadoras propias. También podemos organizar torneos para aumentar el interés de los clientes.</p>
+            </li>
+            <li>
+                <strong>¿Qué acciones podemos realizar para superar nuestras debilidades?</strong>
+                <p>Elaborar un presupuesto, investigar proveedores, planificar las inversiones y adquirir conocimientos sobre administración y mantenimiento de equipos.</p>
+            </li>
+            <li>
+                <strong>¿Cómo podemos prevenir o reducir el impacto de las amenazas?</strong>
+                <p>Comparando precios de proveedores, realizando mantenimiento preventivo, controlando los gastos y cumpliendo con los permisos necesarios para operar.</p>
+            </li>
+            <li>
+                <strong>¿Qué aspectos debemos mejorar antes de poner en marcha la propuesta?</strong>
+                <p>Debemos mejorar nuestra planificación financiera, determinar los precios del servicio, seleccionar los equipos necesarios y comprobar si existe suficiente demanda en la comunidad.</p>
+            </li>
+            </ol>
+
+            <div class="doc-enlace-caja">
+            <span>Documento externo:</span>
+            <!-- PEGA AQUÍ EL ENLACE A TU MATRIZ ORIGINAL -->
+            <a href="https://drive.google.com/file/d/17L7at_UMHNs-1n8ns9PSy18qIn-yEJPO/view?usp=drive_link" target="_blank" class="btn-original">Este es un enlace a la Matriz ↗</a>
+            </div>
+        </section>
+
+        <!-- 6. Conclusión y entrega -->
+        <section class="doc-seccion">
+            <h2>6. Conclusión y entrega</h2>
+            <p>
+            El análisis FODA nos permitió identificar las principales ventajas y dificultades de GAMEZONEZ. Nuestra propuesta tiene como fortaleza ofrecer entretenimiento mediante videojuegos sin necesidad de adquirir equipos propios. También existen oportunidades para atraer diferentes grupos de clientes y organizar actividades recreativas. Sin embargo, debemos considerar la inversión inicial, los gastos de mantenimiento y la competencia. Para desarrollar el negocio necesitamos investigar los proveedores, los costos y la demanda del servicio. Con una buena planificación podremos reducir los riesgos y mejorar nuestras posibilidades de éxito.
+            </p>
+        </section>
+
+        <!-- 7. Criterios de evaluación -->
+        <section class="doc-seccion">
+            <h2>7. Criterios de evaluación</h2>
+            <div class="tabla-responsive"><table class="tabla-portafolio">
+            <thead>
+                <tr>
+                <th>Criterio</th>
+                <th>Puntos</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                <td>Identificación y clasificación correcta de los factores.</td>
+                <td>0.50</td>
+                </tr>
+                <tr>
+                <td>Coherencia de los factores con la propuesta de negocio.</td>
+                <td>0.50</td>
+                </tr>
+                <tr>
+                <td>Interpretación de resultados y conclusión.</td>
+                <td>0.50</td>
+                </tr>
+                <tr>
+                <td>Participación y trabajo colaborativo.</td>
+                <td>0.50</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                <td colspan="1"><strong>TOTAL</strong></td>
+                <td><strong>2.00</strong></td>
+                </tr>
+            </tfoot>
+            </table></div>
+        </section>
+
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-header">
+        <div class="logo">
+            GAME<span>ZONEZ</span>
+        </div>
+        <div class="tag">
+            PORTAFOLIO ACADÉMICO
+        </div>
+        </div>
+
+        <div class="footer-content">
+        <div class="info">
+            <h3>Asignatura</h3>
+            <p>Emprendimiento (MF_004_3)</p>
+        </div>
+        <div class="info">
+            <h3>Curso</h3>
+            <p>6.º A</p>
+        </div>
+        <div class="info">
+            <h3>Centro educativo</h3>
+            <p>Politécnico Miguel Ángel Ibáñez</p>
+        </div>
+        <div class="info">
+            <h3>Docente</h3>
+            <p>Johanny del Carmen Guerrero de la Cruz</p>
+        </div>
+        </div>
+
+        <div class="authors">
+        <h3>Elaborado por</h3>
+        <p>Ewdy Garcia Alcántara</p>
+        <p>Ayendy Marmolejo Robles</p>
+        </div>
+
+        <div class="footer-bottom">
+        Portafolio digital de evidencias · Año escolar 2026–2027 · «Rendirse no es una opción».
+        </div>
+    </footer>
+
+    <script src="../JS/main.js"></script>
+    </body>
+    </html>
